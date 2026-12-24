@@ -1,22 +1,21 @@
 # Live progress of the confirmatory run
 
-*This page updates itself a few times a day. Last update: 24 December 2026, 13:47 UTC.*
+*This page updates itself a few times a day. Last update: 24 December 2026, 18:59 UTC.*
 
-**86% of all answers are in** (183,171 of 211,288). **19 of 28 models are complete.**
+**87% of all answers are in** (184,006 of 211,288). **20 of 28 models are complete.**
 
 ## Still running
 
 | Model | Size | Runs on | Answers saved | Share | Counted (UTC) |
 |---|---|---|---|---|---|
-| gemma2-9b | 9.2B | GitHub | 6,998 of 7,546 | █████████░ 92% | 24 Dec, 00:42 |
+| falcon3-10b | 10.3B | GitHub | 6,740 of 7,546 | ████████░░ 89% | 24 Dec, 16:50 |
 | mistral-nemo-12b | 12.2B | GitHub | 6,641 of 7,546 | ████████░░ 88% | 24 Dec, 11:28 |
-| falcon3-10b | 10.3B | GitHub | 6,611 of 7,546 | ████████░░ 87% | 24 Dec, 00:42 |
 | olmo2-13b | 13.7B | GitHub | 5,058 of 7,546 | ██████░░░░ 67% | 24 Dec, 06:05 |
 | qwen2.5-14b | 14.7B | GitHub | 5,008 of 7,546 | ██████░░░░ 66% | 24 Dec, 06:05 |
 | phi4-14b | 14.7B | GitHub | 4,475 of 7,546 | █████░░░░░ 59% | 24 Dec, 11:28 |
-| gpt-oss-20b | 21B | Groq (free API) | 1,953 of 7,546 | ██░░░░░░░░ 25% | 24 Dec, 10:41 |
-| allam-2-7b | 7B | Groq (free API) | 1,931 of 7,546 | ██░░░░░░░░ 25% | 24 Dec, 10:41 |
-| qwen3.8-27b | 27B | Groq (free API) | 1,133 of 7,546 | █░░░░░░░░░ 15% | 24 Dec, 10:41 |
+| gpt-oss-20b | 21B | Groq (free API) | 2,021 of 7,546 | ██░░░░░░░░ 26% | 24 Dec, 18:58 |
+| allam-2-7b | 7B | Groq (free API) | 1,999 of 7,546 | ██░░░░░░░░ 26% | 24 Dec, 18:58 |
+| qwen3.8-27b | 27B | Groq (free API) | 1,155 of 7,546 | █░░░░░░░░░ 15% | 24 Dec, 18:58 |
 
 Counted at the end of each model's last finished job, so the real number is a little higher.
 
@@ -41,6 +40,7 @@ Counted at the end of each model's last finished job, so the real number is a li
 | falcon3-7b | 7.5B | GitHub | 7,546 of 7,546 |
 | llama3.1-8b | 8B | GitHub | 7,546 of 7,546 |
 | granite3.1-8b | 8.2B | GitHub | 7,546 of 7,546 |
+| gemma2-9b | 9.2B | GitHub | 7,546 of 7,546 |
 | mistral-small-24b | 23.6B | Kaggle GPU | 7,546 of 7,546 |
 | gemma-4-26b | 26B | Google (free API) | 7,546 of 7,546 |
 
