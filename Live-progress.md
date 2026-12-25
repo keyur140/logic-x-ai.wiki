@@ -1,14 +1,14 @@
 # Live progress of the confirmatory run
 
-*This page updates itself a few times a day. Last update: 25 December 2026, 18:59 UTC.*
+*This page updates itself a few times a day. Last update: 25 December 2026, 19:44 UTC.*
 
-**87% of all answers are in** (185,749 of 211,288). **20 of 28 models are complete.**
+**87% of all answers are in** (185,869 of 211,288). **20 of 28 models are complete.**
 
 ## Still running
 
 | Model | Size | Runs on | Answers saved | Share | Counted (UTC) |
 |---|---|---|---|---|---|
-| mistral-nemo-12b | 12.2B | GitHub | 6,908 of 7,546 | █████████░ 91% | 25 Dec, 03:35 |
+| mistral-nemo-12b | 12.2B | GitHub | 7,028 of 7,546 | █████████░ 93% | 25 Dec, 19:42 |
 | falcon3-10b | 10.3B | GitHub | 6,841 of 7,546 | █████████░ 90% | 25 Dec, 08:57 |
 | olmo2-13b | 13.7B | GitHub | 5,430 of 7,546 | ███████░░░ 71% | 25 Dec, 08:57 |
 | qwen2.5-14b | 14.7B | GitHub | 5,278 of 7,546 | ██████░░░░ 69% | 25 Dec, 14:20 |

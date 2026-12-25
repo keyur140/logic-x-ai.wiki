@@ -1,8 +1,8 @@
 {
  "study": "Logic x AI, confirmatory run",
  "what": "saved answers of every model, never a score",
- "updated": "2026-12-25T18:59:06Z",
- "answers": 185749,
+ "updated": "2026-12-25T19:44:03Z",
+ "answers": 185869,
  "answers_wanted": 211288,
  "percent": 87,
  "models": 28,
@@ -219,10 +219,10 @@
    "name": "mistral-nemo-12b",
    "size_b": 12.2,
    "where": "GitHub",
-   "answers": 6908,
+   "answers": 7028,
    "wanted": 7546,
    "complete": false,
-   "counted": "2026-12-25T03:35:15Z"
+   "counted": "2026-12-25T19:42:53Z"
   },
   {
    "name": "gpt-oss-20b",
