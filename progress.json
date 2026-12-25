@@ -1,0 +1,264 @@
+{
+ "study": "Logic x AI, confirmatory run",
+ "what": "saved answers of every model, never a score",
+ "updated": "2026-12-25T15:05:31Z",
+ "answers": 185588,
+ "answers_wanted": 211288,
+ "percent": 87,
+ "models": 28,
+ "models_complete": 20,
+ "per_model": [
+  {
+   "name": "smollm2-360m",
+   "size_b": 0.36,
+   "where": "GitHub",
+   "answers": 7537,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-22T11:55:40Z"
+  },
+  {
+   "name": "qwen2.5-0.5b",
+   "size_b": 0.5,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-18T15:12:49Z"
+  },
+  {
+   "name": "llama3.2-1b",
+   "size_b": 1.2,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-18T16:29:38Z"
+  },
+  {
+   "name": "qwen2.5-1.5b",
+   "size_b": 1.5,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-18T15:45:17Z"
+  },
+  {
+   "name": "smollm2-1.7b",
+   "size_b": 1.7,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-19T22:31:59Z"
+  },
+  {
+   "name": "gemma2-2b",
+   "size_b": 2.6,
+   "where": "GitHub",
+   "answers": 7544,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-22T10:25:59Z"
+  },
+  {
+   "name": "granite3.1-2b",
+   "size_b": 2.5,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-19T22:31:40Z"
+  },
+  {
+   "name": "qwen2.5-3b",
+   "size_b": 3.1,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-18T17:46:09Z"
+  },
+  {
+   "name": "llama3.2-3b",
+   "size_b": 3.2,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-19T23:33:25Z"
+  },
+  {
+   "name": "falcon3-3b",
+   "size_b": 3.2,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-18T21:43:04Z"
+  },
+  {
+   "name": "phi3.5-3.8b",
+   "size_b": 3.8,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-21T06:56:52Z"
+  },
+  {
+   "name": "qwen2.5-7b",
+   "size_b": 7.6,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-22T11:40:00Z"
+  },
+  {
+   "name": "mistral-7b",
+   "size_b": 7.2,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-21T08:15:51Z"
+  },
+  {
+   "name": "olmo2-7b",
+   "size_b": 7.3,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-22T02:40:17Z"
+  },
+  {
+   "name": "falcon3-7b",
+   "size_b": 7.5,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-22T12:03:53Z"
+  },
+  {
+   "name": "llama3.1-8b",
+   "size_b": 8.0,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-23T05:38:17Z"
+  },
+  {
+   "name": "granite3.1-8b",
+   "size_b": 8.2,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-23T07:06:26Z"
+  },
+  {
+   "name": "gemma2-9b",
+   "size_b": 9.2,
+   "where": "GitHub",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-24T16:15:45Z"
+  },
+  {
+   "name": "falcon3-10b",
+   "size_b": 10.3,
+   "where": "GitHub",
+   "answers": 6841,
+   "wanted": 7546,
+   "complete": false,
+   "counted": "2026-12-25T08:57:52Z"
+  },
+  {
+   "name": "olmo2-13b",
+   "size_b": 13.7,
+   "where": "GitHub",
+   "answers": 5430,
+   "wanted": 7546,
+   "complete": false,
+   "counted": "2026-12-25T08:57:50Z"
+  },
+  {
+   "name": "qwen2.5-14b",
+   "size_b": 14.7,
+   "where": "GitHub",
+   "answers": 5278,
+   "wanted": 7546,
+   "complete": false,
+   "counted": "2026-12-25T14:20:24Z"
+  },
+  {
+   "name": "phi4-14b",
+   "size_b": 14.7,
+   "where": "GitHub",
+   "answers": 4730,
+   "wanted": 7546,
+   "complete": false,
+   "counted": "2026-12-25T14:20:42Z"
+  },
+  {
+   "name": "allam-2-7b",
+   "size_b": 7.0,
+   "where": "Groq (free API)",
+   "answers": 2129,
+   "wanted": 7546,
+   "complete": false,
+   "counted": "2026-12-25T10:51:19Z"
+  },
+  {
+   "name": "mistral-nemo-12b",
+   "size_b": 12.2,
+   "where": "GitHub",
+   "answers": 6908,
+   "wanted": 7546,
+   "complete": false,
+   "counted": "2026-12-25T03:35:15Z"
+  },
+  {
+   "name": "gpt-oss-20b",
+   "size_b": 21.0,
+   "where": "Groq (free API)",
+   "answers": 2150,
+   "wanted": 7546,
+   "complete": false,
+   "counted": "2026-12-25T10:51:19Z"
+  },
+  {
+   "name": "mistral-small-24b",
+   "size_b": 23.6,
+   "where": "Kaggle GPU",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": null
+  },
+  {
+   "name": "gemma-4-26b",
+   "size_b": 26.0,
+   "where": "Google (free API)",
+   "answers": 7546,
+   "wanted": 7546,
+   "complete": true,
+   "counted": "2026-12-25T10:51:19Z"
+  },
+  {
+   "name": "qwen3.8-27b",
+   "size_b": 27.0,
+   "where": "Groq (free API)",
+   "answers": 1213,
+   "wanted": 7546,
+   "complete": false,
+   "counted": "2026-12-25T10:51:19Z"
+  }
+ ]
+}

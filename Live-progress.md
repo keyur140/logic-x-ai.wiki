@@ -1,8 +1,8 @@
 # Live progress of the confirmatory run
 
-*This page updates itself a few times a day. Last update: 25 December 2026, 12:39 UTC.*
+*This page updates itself a few times a day. Last update: 25 December 2026, 15:05 UTC.*
 
-**87% of all answers are in** (185,273 of 211,288). **20 of 28 models are complete.**
+**87% of all answers are in** (185,588 of 211,288). **20 of 28 models are complete.**
 
 ## Still running
 
@@ -11,8 +11,8 @@
 | mistral-nemo-12b | 12.2B | GitHub | 6,908 of 7,546 | █████████░ 91% | 25 Dec, 03:35 |
 | falcon3-10b | 10.3B | GitHub | 6,841 of 7,546 | █████████░ 90% | 25 Dec, 08:57 |
 | olmo2-13b | 13.7B | GitHub | 5,430 of 7,546 | ███████░░░ 71% | 25 Dec, 08:57 |
-| qwen2.5-14b | 14.7B | GitHub | 5,113 of 7,546 | ██████░░░░ 67% | 24 Dec, 22:13 |
-| phi4-14b | 14.7B | GitHub | 4,580 of 7,546 | ██████░░░░ 60% | 25 Dec, 03:00 |
+| qwen2.5-14b | 14.7B | GitHub | 5,278 of 7,546 | ██████░░░░ 69% | 25 Dec, 14:20 |
+| phi4-14b | 14.7B | GitHub | 4,730 of 7,546 | ██████░░░░ 62% | 25 Dec, 14:20 |
 | gpt-oss-20b | 21B | Groq (free API) | 2,150 of 7,546 | ██░░░░░░░░ 28% | 25 Dec, 10:51 |
 | allam-2-7b | 7B | Groq (free API) | 2,129 of 7,546 | ██░░░░░░░░ 28% | 25 Dec, 10:51 |
 | qwen3.8-27b | 27B | Groq (free API) | 1,213 of 7,546 | █░░░░░░░░░ 16% | 25 Dec, 10:51 |
