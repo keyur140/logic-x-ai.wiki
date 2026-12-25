@@ -1,8 +1,8 @@
 {
  "study": "Logic x AI, confirmatory run",
  "what": "saved answers of every model, never a score",
- "updated": "2026-12-25T15:10:49Z",
- "answers": 185674,
+ "updated": "2026-12-25T18:50:01Z",
+ "answers": 185749,
  "answers_wanted": 211288,
  "percent": 87,
  "models": 28,
@@ -210,10 +210,10 @@
    "name": "allam-2-7b",
    "size_b": 7.0,
    "where": "Groq (free API)",
-   "answers": 2164,
+   "answers": 2194,
    "wanted": 7546,
    "complete": false,
-   "counted": "2026-12-25T15:10:18Z"
+   "counted": "2026-12-25T18:49:16Z"
   },
   {
    "name": "mistral-nemo-12b",
@@ -228,10 +228,10 @@
    "name": "gpt-oss-20b",
    "size_b": 21.0,
    "where": "Groq (free API)",
-   "answers": 2184,
+   "answers": 2214,
    "wanted": 7546,
    "complete": false,
-   "counted": "2026-12-25T15:10:18Z"
+   "counted": "2026-12-25T18:49:16Z"
   },
   {
    "name": "mistral-small-24b",
@@ -249,16 +249,16 @@
    "answers": 7546,
    "wanted": 7546,
    "complete": true,
-   "counted": "2026-12-25T15:10:18Z"
+   "counted": "2026-12-25T18:49:16Z"
   },
   {
    "name": "qwen3.8-27b",
    "size_b": 27.0,
    "where": "Groq (free API)",
-   "answers": 1230,
+   "answers": 1245,
    "wanted": 7546,
    "complete": false,
-   "counted": "2026-12-25T15:10:18Z"
+   "counted": "2026-12-25T18:49:16Z"
   }
  ]
 }
