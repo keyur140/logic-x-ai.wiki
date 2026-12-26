@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-labelledby="t">
-<title id="t">Final run of the Logic x AI study: 89% of all answers are in (188,371 of 211,288). 21 of 28 models are complete. Counted 26 December 2026, 17:48 UTC.</title>
+<title id="t">Final run of the Logic x AI study: 89% of all answers are in (188,371 of 211,288). 21 of 28 models are complete. Counted 26 December 2026, 21:06 UTC.</title>
 <!-- Made by fullrun/progress.py. Author: KEYUR SHAILESHKUMAR PATEL, ORCID 0009-0008-5261-043X. CC BY 4.0. -->
 <style>text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#191919}.s{fill:#666}.b{fill:#fff;stroke:#d9d9d9}.t{fill:#cce3fd}.f{fill:#257de0}@media(prefers-color-scheme:dark){text{fill:#efefef}.s{fill:#9c9c9c}.b{fill:#191919;stroke:#383838}.t{fill:#0e3d7e}.f{fill:#338ced}}</style>
 <rect class="b" x="1" y="1" width="798" height="438" rx="20"/>
@@ -65,5 +65,5 @@
 <path class="f" d="M736.3 330V311.0q0 -4 4 -4h13.7q4 0 4 4V330z"/>
 <text class="s" x="40" y="364" font-size="24">smallest model</text>
 <text class="s" x="760" y="364" font-size="24" text-anchor="end">largest model</text>
-<text class="s" x="40" y="412" font-size="24">Counted 26 December 2026, 17:48 UTC. Never a score.</text>
+<text class="s" x="40" y="412" font-size="24">Counted 26 December 2026, 21:06 UTC. Never a score.</text>
 </svg>
