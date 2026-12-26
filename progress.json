@@ -1,12 +1,12 @@
 {
  "study": "Logic x AI, confirmatory run",
  "what": "saved answers of every model, never a score",
- "updated": "2026-12-26T10:19:16Z",
- "answers": 187144,
+ "updated": "2026-12-26T11:57:03Z",
+ "answers": 187662,
  "answers_wanted": 211288,
  "percent": 88,
  "models": 28,
- "models_complete": 20,
+ "models_complete": 21,
  "per_model": [
   {
    "name": "smollm2-360m",
@@ -219,10 +219,10 @@
    "name": "mistral-nemo-12b",
    "size_b": 12.2,
    "where": "GitHub",
-   "answers": 7028,
+   "answers": 7546,
    "wanted": 7546,
-   "complete": false,
-   "counted": "2026-12-25T19:42:53Z"
+   "complete": true,
+   "counted": "2026-12-26T11:00:08Z"
   },
   {
    "name": "gpt-oss-20b",

@@ -1,14 +1,13 @@
 # Live progress of the confirmatory run
 
-*This page updates itself a few times a day. Last update: 26 December 2026, 10:19 UTC.*
+*This page updates itself a few times a day. Last update: 26 December 2026, 11:57 UTC.*
 
-**88% of all answers are in** (187,144 of 211,288). **20 of 28 models are complete.**
+**88% of all answers are in** (187,662 of 211,288). **21 of 28 models are complete.**
 
 ## Still running
 
 | Model | Size | Runs on | Answers saved | Share | Counted (UTC) |
 |---|---|---|---|---|---|
-| mistral-nemo-12b | 12.2B | GitHub | 7,028 of 7,546 | █████████░ 93% | 25 Dec, 19:42 |
 | falcon3-10b | 10.3B | GitHub | 6,949 of 7,546 | █████████░ 92% | 26 Dec, 01:05 |
 | olmo2-13b | 13.7B | GitHub | 5,775 of 7,546 | ███████░░░ 76% | 26 Dec, 01:05 |
 | qwen2.5-14b | 14.7B | GitHub | 5,508 of 7,546 | ███████░░░ 72% | 26 Dec, 06:27 |
@@ -41,6 +40,7 @@ Counted at the end of each model's last finished job, so the real number is a li
 | llama3.1-8b | 8B | GitHub | 7,546 of 7,546 |
 | granite3.1-8b | 8.2B | GitHub | 7,546 of 7,546 |
 | gemma2-9b | 9.2B | GitHub | 7,546 of 7,546 |
+| mistral-nemo-12b | 12.2B | GitHub | 7,546 of 7,546 |
 | mistral-small-24b | 23.6B | Kaggle GPU | 7,546 of 7,546 |
 | gemma-4-26b | 26B | Google (free API) | 7,546 of 7,546 |
 

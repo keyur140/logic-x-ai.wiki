@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-labelledby="t">
-<title id="t">Final run of the Logic x AI study: 88% of all answers are in (187,144 of 211,288). 20 of 28 models are complete. Counted 26 December 2026, 10:19 UTC.</title>
+<title id="t">Final run of the Logic x AI study: 88% of all answers are in (187,662 of 211,288). 21 of 28 models are complete. Counted 26 December 2026, 11:57 UTC.</title>
 <!-- Made by fullrun/progress.py. Author: KEYUR SHAILESHKUMAR PATEL, ORCID 0009-0008-5261-043X. CC BY 4.0. -->
 <style>text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#191919}.s{fill:#666}.b{fill:#fff;stroke:#d9d9d9}.t{fill:#cce3fd}.f{fill:#257de0}@media(prefers-color-scheme:dark){text{fill:#efefef}.s{fill:#9c9c9c}.b{fill:#191919;stroke:#383838}.t{fill:#0e3d7e}.f{fill:#338ced}}</style>
 <rect class="b" x="1" y="1" width="798" height="438" rx="20"/>
 <text class="s" x="40" y="50" font-size="26">Final run, counted live</text>
 <text x="36" y="156" font-size="104" font-weight="700">88%</text>
 <text x="350" y="112" font-size="30">of all answers are in</text>
-<text x="350" y="154" font-size="30">20 of 28 models complete</text>
+<text x="350" y="154" font-size="30">21 of 28 models complete</text>
 <path class="t" d="M42.0 330V204.0q0 -4 4 -4h13.7q4 0 4 4V330z"/>
 <path class="f" d="M42.0 330V204.2q0 -4 4 -4h13.7q4 0 4 4V330z"/>
 <path class="t" d="M67.7 330V204.0q0 -4 4 -4h13.7q4 0 4 4V330z"/>
@@ -48,7 +48,7 @@
 <path class="t" d="M530.6 330V204.0q0 -4 4 -4h13.7q4 0 4 4V330z"/>
 <path class="f" d="M530.6 330V214.3q0 -4 4 -4h13.7q4 0 4 4V330z"/>
 <path class="t" d="M556.3 330V204.0q0 -4 4 -4h13.7q4 0 4 4V330z"/>
-<path class="f" d="M556.3 330V212.9q0 -4 4 -4h13.7q4 0 4 4V330z"/>
+<path class="f" d="M556.3 330V204.0q0 -4 4 -4h13.7q4 0 4 4V330z"/>
 <path class="t" d="M582.0 330V204.0q0 -4 4 -4h13.7q4 0 4 4V330z"/>
 <path class="f" d="M582.0 330V234.5q0 -4 4 -4h13.7q4 0 4 4V330z"/>
 <path class="t" d="M607.7 330V204.0q0 -4 4 -4h13.7q4 0 4 4V330z"/>
@@ -65,5 +65,5 @@
 <path class="f" d="M736.3 330V311.6q0 -4 4 -4h13.7q4 0 4 4V330z"/>
 <text class="s" x="40" y="364" font-size="24">smallest model</text>
 <text class="s" x="760" y="364" font-size="24" text-anchor="end">largest model</text>
-<text class="s" x="40" y="412" font-size="24">Counted 26 December 2026, 10:19 UTC. Never a score.</text>
+<text class="s" x="40" y="412" font-size="24">Counted 26 December 2026, 11:57 UTC. Never a score.</text>
 </svg>
